@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Malar Silks SQL Explorer</title>
+  <style>
+    :root {
+      --bg: var(--color-background-primary, #FAF8F3);
+      --card: var(--color-background-secondary, #FFFFFF);
+      --text: var(--color-text-primary, #0F1E36);
+      --muted: var(--color-text-secondary, #5F6B7D);
+      --border: var(--color-border-primary, #E5DFD2);
+      --accent: #B89246;
+      --navy: #0F1E36;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 14px;
+      background: var(--bg);
+      color: var(--text);
+      font-family: var(--font-sans, system-ui, -apple-system, sans-serif);
+      font-size: 12.5px;
+    }
+    .hdr {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-bottom: 10px;
+      border-bottom: 2px solid var(--accent);
+      margin-bottom: 12px;
+    }
+    .title { font-weight: 700; font-size: 15px; color: var(--navy); }
+    .badge {
+      background: #EAF5F0; color: #1F6F52; border: 1px solid #CBE5D8;
+      padding: 2px 8px; border-radius: 4px; font-size: 11px; font-weight: 600;
+    }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 8px; margin-bottom: 12px; }
+    .kpi { background: var(--card); border: 1px solid var(--border); border-radius: 6px; padding: 8px 10px; }
+    .kpi-lbl { font-size: 10px; text-transform: uppercase; color: var(--muted); letter-spacing: 0.06em; }
+    .kpi-val { font-size: 15px; font-weight: 700; margin-top: 2px; font-variant-numeric: tabular-nums; }
+    input {
+      width: 100%; padding: 7px 10px; border: 1px solid var(--border);
+      border-radius: 6px; font-size: 12px; margin-bottom: 10px; background: var(--card); color: var(--text);
+    }
+    table { width: 100%; border-collapse: collapse; background: var(--card); border: 1px solid var(--border); border-radius: 6px; overflow: hidden; }
+    th, td { padding: 6px 8px; border-bottom: 1px solid var(--border); text-align: left; }
+    th { background: var(--navy); color: #fff; font-size: 11px; font-weight: 600; }
+    td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+    tr.row:hover { background: rgba(184, 146, 70, 0.08); cursor: pointer; }
+    .detail { margin-top: 12px; background: var(--card); border: 1px solid var(--border); border-radius: 6px; padding: 10px; }
+  </style>
+</head>
+<body>
+  <div id="root"><p style="color:#5F6B7D">Connecting to Malar Silks Read-Only SQL Explorer…</p></div>
+  <script type="module">/*__BUNDLE__*/</script>
+</body>
+</html>

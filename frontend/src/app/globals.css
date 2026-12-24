@@ -1,0 +1,88 @@
+@import "tailwindcss";
+
+:root {
+  --ms-maroon: #7a1316;
+  --ms-maroon-dark: #560b0e;
+  --ms-maroon-mid: #941f23;
+  --ms-maroon-soft: #f9eded;
+  --ms-marigold: #e28f35;
+  --ms-marigold-deep: #b86c1a;
+  --ms-marigold-soft: #fdf3e6;
+  --ms-ivory: #fbf8f3;
+  --ms-surface: #ffffff;
+  --ms-border: #e7ded2;
+  --ms-border-subtle: #f1eae0;
+  --ms-ink: #241413;
+  --ms-muted: #6b5a57;
+  --ms-emerald: #1f6b4e;
+  --ms-crimson: #a82626;
+}
+
+@theme inline {
+  --color-maroon: var(--ms-maroon);
+  --color-maroon-dark: var(--ms-maroon-dark);
+  --color-marigold: var(--ms-marigold);
+  --color-ivory: var(--ms-ivory);
+  --font-sans: var(--font-inter), system-ui, sans-serif;
+  --font-display: var(--font-cormorant), Georgia, serif;
+}
+
+html, body {
+  background-color: var(--ms-ivory);
+  color: var(--ms-ink);
+  font-family: var(--font-inter), system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Subtle heritage silk-weave background pattern for maroon brand panels */
+.silk-weave-bg {
+  background-color: #7a1316;
+  background-image:
+    radial-gradient(ellipse at 18% 20%, rgba(226, 143, 53, 0.16) 0%, transparent 48%),
+    radial-gradient(ellipse at 85% 85%, rgba(62, 6, 8, 0.65) 0%, transparent 55%),
+    repeating-linear-gradient(
+      45deg,
+      rgba(255, 255, 255, 0.025) 0px,
+      rgba(255, 255, 255, 0.025) 1px,
+      transparent 1px,
+      transparent 14px
+    );
+}
+
+.silk-sidebar-bg {
+  background: linear-gradient(180deg, #7a1316 0%, #640e11 58%, #4d090b 100%);
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #fff !important;
+  }
+  .print-sheet {
+    box-shadow: none !important;
+    border: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+}
+
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #d8cbb9;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #b86c1a;
+}

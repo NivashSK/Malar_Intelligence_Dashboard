@@ -1,0 +1,37 @@
+# Secrets & environment
+.env
+*.env
+!.env.example
+*.local
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Node / Next.js
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+mcp_server/ui/node_modules/
+
+# Local SQLite / backups / runtime logs
+*.db
+*.db-journal
+*.db-shm
+*.db-wal
+*.log
+logs/
+
+# Private schema dumps, customer screenshots & rendered media
+docs/raw_schema/
+docs/video_build/shots/
+docs/video_build/audio/
+docs/video_build/audio_ta/
+docs/video_build/check_*.png
+docs/*.mp4
+
+# IDE
+.vscode/
+.idea/
